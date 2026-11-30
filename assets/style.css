@@ -127,3 +127,17 @@ html{scroll-behavior:smooth}
 .doors a:hover,.doors a:focus-visible{background:var(--terra-dark,#A9452E);color:#fff}
 .doors-home{background:none;gap:1rem;margin-top:1.5rem}
 .doors-home a{padding:1rem 1.8rem;font-size:1.15rem;border:2px solid var(--green,#2F6B3F)}
+
+.footer-legal{display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem .9rem;margin:.85rem 0 .15rem;padding:0}
+.footer-legal a{color:var(--green);font-weight:700}
+.legal-page .site-header h1{font-size:clamp(1.7rem,5.5vw,2.5rem);max-width:22ch;font-weight:normal}
+.legal-doc{text-align:left;max-width:42rem;margin:1.25rem auto 0}
+.legal-doc h2{margin-top:1.7rem}
+.legal-doc h2:first-child{margin-top:0}
+.legal-doc table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.95rem}
+.legal-doc th,.legal-doc td{border:1px solid var(--line,#e6e1d9);padding:.45rem .6rem;text-align:left;vertical-align:top}
+.legal-doc th{background:var(--green-soft);font-weight:700}
+.legal-doc ol,.legal-doc ul{padding-left:1.25rem}
+.legal-doc li{margin:.25rem 0}
+.legal-doc blockquote{margin:1rem 0;padding:.85rem 1rem;background:var(--green-soft);border-left:4px solid var(--green);border-radius:8px}
+.sobre-retrato{display:block;width:100%;max-width:280px;height:auto;margin:.3rem auto 1.2rem;border-radius:18px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
