@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="es-ES">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>¿En qué punto está vuestra relación de pareja? · Alma Norel</title>
+  <meta name="description" content="Nos falta un rato para ser amigos, cómplices. Cinco preguntas, dos minutos y un resultado al momento: descubre qué necesitáis hoy, si más diálogo, más calma o más tiempo juntos.">
+  <link rel="canonical" href="https://almanorel.com/blog/en-que-punto-esta-vuestra-relacion-de-pareja.html">
+  <meta property="og:title" content="¿En qué punto está vuestra relación de pareja?">
+  <meta property="og:description" content="Descubre qué necesitáis hoy: más diálogo, más calma o más tiempo juntos.">
+  <meta property="og:image" content="https://almanorel.com/assets/img/blog/test-pareja/cabecera.jpg">
+  <meta name="twitter:image" content="https://almanorel.com/assets/img/blog/test-pareja/cabecera.jpg">
+  <meta property="og:url" content="https://almanorel.com/blog/en-que-punto-esta-vuestra-relacion-de-pareja.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Alma Norel">
+  <meta name="theme-color" content="#2F6B3F">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+  <style>
+  .blog-fig{margin:1.4rem 0}
+  .blog-fig img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line);box-shadow:0 4px 14px rgba(38,34,29,.08)}
+  .post h2,.post h3{margin-top:1.6em}
+  .btn.go::after{content:" →"}
+  .btn.nofill::after{content:""}
+  .site-header .lead-line{font-family:var(--font-title);font-style:italic;font-size:clamp(1.15rem,4.4vw,1.5rem);color:var(--terra-ink);margin:0 auto .6rem;max-width:30rem;text-wrap:balance}
+  .site-header .subtitle{max-width:34rem;margin:.2rem auto 0;font-size:1.02rem;letter-spacing:0;text-wrap:balance}
+  .nota-test{background:var(--green-soft);border-left:4px solid var(--green);border-radius:10px;padding:.8rem 1rem;margin:1.2rem 0;font-size:.98rem}
+  /* Test */
+  .progreso{position:sticky;top:0;z-index:5;background:var(--card);padding:.55rem 0 .5rem;margin:1.2rem 0 .4rem;border-bottom:1px solid var(--line)}
+  .progreso p{margin:0 0 .35rem;font-size:.92rem;font-weight:700;color:var(--muted)}
+  .barra{height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+  .barra i{display:block;height:100%;width:0;background:var(--green);border-radius:99px;transition:width .3s}
+  fieldset.pregunta{border:0;padding:0;margin:1.5rem 0 0;min-width:0}
+  fieldset.pregunta legend{padding:0;font-family:var(--font-title);font-weight:700;font-size:1.22rem;line-height:1.3;color:var(--green);margin-bottom:.7rem}
+  .opcion{display:block;position:relative;margin:.5rem 0}
+  .opcion input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+  .opcion span{display:block;padding:.85rem 1rem .85rem 2.9rem;background:#fff;border:2px solid var(--line);border-radius:16px;line-height:1.45;transition:border-color .15s,background-color .15s,transform .15s;position:relative}
+  .opcion span::before{content:"";position:absolute;left:.95rem;top:50%;width:1.15rem;height:1.15rem;margin-top:-.575rem;border-radius:50%;border:2px solid var(--muted);background:#fff}
+  .opcion:hover span{border-color:var(--leaf);transform:translateY(-1px)}
+  .opcion input:checked + span{border-color:var(--green);background:var(--green-soft);font-weight:700}
+  .opcion input:checked + span::before{border-color:var(--green);background:radial-gradient(circle,var(--green) 0 45%,#fff 50%)}
+  .opcion input:focus-visible + span{outline:3px solid var(--terra);outline-offset:2px}
+  /* Resultado */
+  #resultado{margin-top:2.2rem;scroll-margin-top:4.5rem}
+  .perfil{border-top:6px solid var(--terra);background:#fff;border-radius:20px;padding:1.2rem 1.1rem 1.4rem;margin:1.2rem 0;border-left:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .perfil h3{font-family:var(--font-title);font-size:clamp(1.45rem,5.6vw,1.9rem);line-height:1.2;color:var(--green);margin:.2rem 0 .6rem}
+  .perfil .etiqueta{display:inline-block;background:var(--peach-soft);color:var(--terra-ink);border:1.5px solid var(--peach);border-radius:999px;padding:.2rem .8rem;font-size:.85rem;font-weight:800}
+  .perfil .consejo{background:var(--sun-soft);border-radius:14px;padding:.85rem 1rem;margin:1rem 0}
+  .perfil .consejo strong{display:block;margin-bottom:.2rem}
+  .perfil blockquote{margin:1.1rem 0;padding:.4rem 0 .4rem 1rem;border-left:4px solid var(--terra-2);font-family:var(--font-title);font-style:italic;font-size:1.18rem;line-height:1.45;color:var(--ink)}
+  .perfil .leer{margin:1rem 0 0;padding-left:1.1rem}
+  .perfil .leer li{margin:.3rem 0}
+  .empate{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:10px;padding:.8rem 1rem;margin:1rem 0}
+  .tarjeta{background:var(--card);border:2px dashed var(--peach);border-radius:20px;padding:1.2rem 1.1rem;margin:1.6rem 0}
+  .tarjeta h3{margin-top:0;font-family:var(--font-title);color:var(--green)}
+  .tarjeta textarea{width:100%;min-height:10.5rem;font:inherit;line-height:1.5;padding:.8rem;border:2px solid var(--line);border-radius:14px;background:#fff;color:var(--ink);resize:vertical}
+  .acciones{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.8rem;align-items:center}
+  button.btn{border:0;cursor:pointer;font-family:inherit}
+  .btn.sec{background:#fff;color:var(--green);border:2px solid var(--green);box-shadow:none}
+  .btn.sec:hover{background:var(--green);color:#fff}
+  .copiado{font-weight:700;color:var(--green)}
+  .reiniciar{margin-top:1rem}
+  .aviso-final{font-size:.95rem;color:var(--muted)}
+  [hidden]{display:none!important}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+  <nav class="doors" aria-label="Secciones principales"><a href="https://almanorel.com/cuentos/">Cuentos para Imaginar</a><a href="https://almanorel.com/lecturas/">Lecturas para tu camino</a></nav>
+    <div class="wrap">
+      <p class="brand-kicker">Alma Norel</p>
+      <p class="lead-line">Nos falta un rato para ser amigos, cómplices.</p>
+      <h1>¿En qué punto está vuestra relación de pareja?</h1>
+      <p class="subtitle">Descubre qué necesitáis hoy: más diálogo, más calma o más tiempo juntos</p>
+      <nav class="toc" aria-label="Secciones"><ul><li><a href="https://almanorel.com/cuentos/">Los cuentos</a></li><li><a href="https://almanorel.com/blog/">Blog</a></li><li><a href="https://almanorel.com/cuentos/#contacto">Contacto</a></li></ul></nav>
+    </div>
+  </header>
+  <main id="contenido" class="wrap">
+    <article class="card post">
+      <p><em>Por Alma Norel</em></p>
+      <figure class="blog-fig">
+        <picture>
+          <source type="image/webp" srcset="/assets/img/blog/test-pareja/cabecera.webp">
+          <img src="/assets/img/blog/test-pareja/cabecera.jpg" width="1200" height="675" decoding="async" alt="Dibujo a lápiz en escala de grises de una pareja sentada en el sofá de casa, tomados de la mano y mirándose con una sonrisa tranquila.">
+        </picture>
+      </figure>
+      <p>En casa casi nunca pasa nada grave. Lo que pasa es que los días van deprisa: la cena, el trabajo, las tareas, el móvil… y, sin darnos cuenta, nos vamos quedando sin ese rato para ser amigos, cómplices.</p>
+      <p>Este test no mide nada ni pone nota a vuestra relación. Son cinco preguntas, dos minutos, y un resultado que aparece solo cuando terminas: una pista sencilla de lo que os puede venir bien <strong>hoy</strong>.</p>
+      <p class="nota-test">Elige la opción que <strong>más se parezca a lo que os pasa ahora</strong>, no a lo que os gustaría que pasase. No hay respuestas buenas ni malas.</p>
+
+      <noscript><p class="nota-test">Para ver el test necesitas tener JavaScript activado en tu navegador.</p></noscript>
+
+      <form id="test" novalidate>
+        <div class="progreso" aria-live="polite">
+          <p id="progreso-texto">Pregunta 0 de 5</p>
+          <div class="barra" aria-hidden="true"><i id="progreso-barra"></i></div>
+        </div>
+
+        <!-- El atributo data-p guarda el perfil (d = diálogo, c = calma, t = tiempo juntos). El orden de las opciones está mezclado a propósito en cada pregunta. -->
+        <fieldset class="pregunta">
+          <legend>1. Al final del día, en casa, lo que más se nota entre vosotros es que…</legend>
+          <label class="opcion"><input type="radio" name="q1" value="t" required><span>estamos en la misma casa, pero cada uno a lo suyo.</span></label>
+          <label class="opcion"><input type="radio" name="q1" value="d"><span>hablamos de lo práctico (la cena, los recados, las facturas), pero poco de cómo estamos de verdad.</span></label>
+          <label class="opcion"><input type="radio" name="q1" value="c"><span>llegamos tan cansados que cualquier cosa nos hace saltar.</span></label>
+        </fieldset>
+
+        <fieldset class="pregunta">
+          <legend>2. Cuando aparece un pequeño roce, lo más habitual es que…</legend>
+          <label class="opcion"><input type="radio" name="q2" value="c"><span>salte rápido, por el cansancio, y luego nos arrepintamos.</span></label>
+          <label class="opcion"><input type="radio" name="q2" value="t"><span>lo dejemos pasar porque nunca hay un momento tranquilo para hablarlo.</span></label>
+          <label class="opcion"><input type="radio" name="q2" value="d"><span>cada uno se calle lo que piensa y se lo quede dentro.</span></label>
+        </fieldset>
+
+        <fieldset class="pregunta">
+          <legend>3. Un sábado cualquiera, ¿qué os apetecería más?</legend>
+          <label class="opcion"><input type="radio" name="q3" value="t"><span>Hacer un plan los dos solos, aunque sea pequeño.</span></label>
+          <label class="opcion"><input type="radio" name="q3" value="c"><span>Que nadie nos pida nada y poder parar un rato.</span></label>
+          <label class="opcion"><input type="radio" name="q3" value="d"><span>Sentarnos a charlar de verdad, sin prisas, como antes.</span></label>
+        </fieldset>
+
+        <fieldset class="pregunta">
+          <legend>4. De los primeros tiempos, ¿qué es lo que más echas de menos?</legend>
+          <label class="opcion"><input type="radio" name="q4" value="d"><span>Contarnos todo y preguntarnos «¿cómo estás?» esperando la respuesta.</span></label>
+          <label class="opcion"><input type="radio" name="q4" value="t"><span>Las ganas de buscar ratos para estar los dos.</span></label>
+          <label class="opcion"><input type="radio" name="q4" value="c"><span>Sentirnos ligeros, sin tanta prisa ni tanta mochila.</span></label>
+        </fieldset>
+
+        <fieldset class="pregunta">
+          <legend>5. ¿Qué frase os suena más a vosotros?</legend>
+          <label class="opcion"><input type="radio" name="q5" value="c"><span>«Estamos agotados, y se nota.»</span></label>
+          <label class="opcion"><input type="radio" name="q5" value="d"><span>«Hablamos mucho, pero no nos contamos.»</span></label>
+          <label class="opcion"><input type="radio" name="q5" value="t"><span>«Vivimos juntos, pero casi no nos vemos.»</span></label>
+        </fieldset>
+      </form>
+
+      <section id="resultado" aria-live="polite" tabindex="-1" hidden>
+        <h2>Esto es lo que parecéis necesitar hoy</h2>
+        <p id="aviso-empate" class="empate" hidden>Os salen <strong>dos perfiles a la vez</strong>. Es muy normal: casi todas las parejas necesitan un poco de cada cosa. Te dejamos los dos para que veas cuál os encaja más.</p>
+
+        <div class="perfil" id="perfil-d" hidden>
+          <span class="etiqueta">Perfil A</span>
+          <h3>Necesitáis más diálogo</h3>
+          <figure class="blog-fig">
+            <picture>
+              <source type="image/webp" srcset="/assets/img/blog/test-pareja/perfil-dialogo.webp">
+              <img src="/assets/img/blog/test-pareja/perfil-dialogo.jpg" width="1200" height="675" decoding="async" loading="lazy" alt="Ilustración en escala de grises de una pareja sentada a la mesa de la cocina, hablando con calma sobre dos tazas de café y mirándose con una sonrisa.">
+            </picture>
+          </figure>
+          <p>Entre vosotros hay cariño, pero el día a día se os va en organizar, y lo que sentís se queda sin contar. No hace falta una gran conversación: hace falta un rato en el que el otro vuelva a ser a quien le cuentas las cosas.</p>
+          <div class="consejo"><strong>Para esta semana</strong>Diez minutos al día, sin móviles ni tele, para preguntaros «¿cómo estás de verdad?» y escuchar la respuesta sin arreglarla.</div>
+          <blockquote>No nos falta amor. Nos falta un rato para contarnos.</blockquote>
+          <p><strong>Para seguir leyendo:</strong></p>
+          <ul class="leer">
+            <li><a href="https://almanorel.com/blog/candado-invisible-creencias-hijos.html">El candado invisible (II): las creencias que heredamos y transmitimos a nuestros hijos</a> — sobre cómo cada uno trae de casa su manera de hablar (o no hablar) de los problemas.</li>
+            <li><a href="https://almanorel.com/blog/candado-invisible-creencias-amor.html">El candado invisible (I): las creencias que condicionan nuestra manera de amar</a> — sobre el «¿qué tal tu día?» que de verdad espera la respuesta.</li>
+          </ul>
+        </div>
+
+        <div class="perfil" id="perfil-c" hidden>
+          <span class="etiqueta">Perfil B</span>
+          <h3>Necesitáis más calma</h3>
+          <figure class="blog-fig">
+            <picture>
+              <source type="image/webp" srcset="/assets/img/blog/test-pareja/perfil-calma.webp">
+              <img src="/assets/img/blog/test-pareja/perfil-calma.jpg" width="1200" height="675" decoding="async" loading="lazy" alt="Ilustración en escala de grises de una pareja descansando en el sofá bajo una manta, con los ojos cerrados y una taza humeante en la mesita.">
+            </picture>
+          </figure>
+          <p>Estáis cansados, y el cansancio acorta la mecha: un comentario sin importancia se convierte en roce. No es que os llevéis mal; es que llegáis al límite antes de poder escucharos. Con un poco de pausa, mucho de lo que ahora salta se queda en nada.</p>
+          <div class="consejo"><strong>Para esta semana</strong>Cinco minutos de pausa cuando entréis por la puerta, antes de hablar de nada: quitaros el abrigo, respirar, tomar un vaso de agua. Y después, la conversación.</div>
+          <blockquote>No nos falta amor. Nos falta calma para escucharnos.</blockquote>
+          <p><strong>Para seguir leyendo:</strong></p>
+          <ul class="leer">
+            <li><a href="https://almanorel.com/blog/el-miedo-lo-que-traemos-al-nacer-3.html">El miedo, el compañero de vida invisible</a> — parar, respirar y volver al cuerpo antes de responder.</li>
+            <li><a href="https://almanorel.com/blog/el-miedo-lo-que-traemos-al-nacer-2.html">El miedo: lo que traemos al nacer (parte 2)</a></li>
+            <li><a href="https://almanorel.com/blog/el-miedo-lo-que-traemos-al-nacer-1.html">El miedo: lo que traemos al nacer (parte 1)</a></li>
+          </ul>
+        </div>
+
+        <div class="perfil" id="perfil-t" hidden>
+          <span class="etiqueta">Perfil C</span>
+          <h3>Necesitáis más tiempo juntos</h3>
+          <figure class="blog-fig">
+            <picture>
+              <source type="image/webp" srcset="/assets/img/blog/test-pareja/perfil-tiempo-juntos.webp">
+              <img src="/assets/img/blog/test-pareja/perfil-tiempo-juntos.jpg" width="1200" height="675" decoding="async" loading="lazy" alt="Ilustración en escala de grises de una pareja que pasea de la mano por un camino con árboles, riéndose, con una cesta de picnic.">
+            </picture>
+          </figure>
+          <p>Compartís casa, rutinas y mil tareas, pero casi no compartís ratos. Cada uno va a lo suyo y, sin querer, os vais haciendo compañeros de piso en vez de amigos y cómplices. Lo bueno es que se arregla con cosas pequeñas y constantes, no con grandes planes.</p>
+          <div class="consejo"><strong>Para esta semana</strong>Una cita pequeña, solo los dos: un café, un paseo, cenar sin pantallas. Ponedla en el calendario como cualquier otra cita importante.</div>
+          <blockquote>No nos falta amor. Nos falta un rato para ser amigos, cómplices.</blockquote>
+          <p><strong>Para seguir leyendo:</strong></p>
+          <ul class="leer">
+            <li><a href="https://almanorel.com/blog/candado-invisible-creencias-amor.html">El candado invisible (I): las creencias que condicionan nuestra manera de amar</a> — sobre cómo cuidarnos mientras seguimos juntos: el «gracias», los pequeños detalles, el tiempo.</li>
+          </ul>
+        </div>
+
+        <div class="tarjeta">
+          <h3>¿Lo hace él (o ella) también?</h3>
+          <p>Mándale esta tarjeta a tu pareja y comparad vuestros resultados. A veces cada uno ve el día a día desde un lado distinto, y hablarlo ya es un buen primer paso.</p>
+          <label for="texto-tarjeta" class="meta">Texto para compartir (puedes cambiarlo antes de enviarlo)</label>
+          <textarea id="texto-tarjeta"></textarea>
+          <div class="acciones">
+            <button type="button" class="btn nofill" id="copiar">Copiar texto</button>
+            <a class="btn sec nofill" id="whatsapp" href="#" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+            <span class="copiado" id="copiado" role="status" hidden>¡Copiado!</span>
+          </div>
+        </div>
+
+        <p class="aviso-final">Este test es una pequeña guía para conversar, no un diagnóstico ni una valoración de vuestra relación. Si te apetece contarle a alguien cómo te sientes, no hace falta esperar a que «sea grave»: se puede pedir ayuda en cualquier momento.</p>
+        <p class="reiniciar"><button type="button" class="btn sec nofill" id="reiniciar">Volver a empezar</button></p>
+      </section>
+
+      <p><a href="https://almanorel.com/blog/">← Volver al blog</a></p>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Alma Norel · Cuentos para Imaginar</p>
+      <p>Sitio de Alma Norel. Los libros se venden en Amazon.</p>
+      <p>Como afiliada de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables.</p>
+      <p><strong>Privacidad:</strong> esta web usa GoatCounter, una estadística de visitas sin cookies que no recoge datos personales ni rastrea a nadie entre webs.</p>
+      <p>almanorel.com es un sitio de ASSET TOKEN SOLUTIONS LLC · 30 N Gould St Ste N, Sheridan, WY 82801 (EE. UU.)</p>
+      <nav class="footer-legal" aria-label="Información legal">
+        <a href="https://almanorel.com/aviso-legal/">Aviso legal</a>
+        <a href="https://almanorel.com/politica-de-privacidad/">Política de privacidad</a>
+        <a href="https://almanorel.com/condiciones-de-venta/">Condiciones de venta</a>
+        <a href="https://almanorel.com/sobre-mi/">Sobre mí</a>
+      </nav>
+      <nav class="footer-social" aria-label="Redes de Alma Norel">
+        <a href="https://www.instagram.com/alma_norel/" target="_blank" rel="noopener" aria-label="Instagram de Alma Norel, se abre en una pestaña nueva">Instagram</a>
+        <a href="https://www.youtube.com/@alma_norel" target="_blank" rel="noopener" aria-label="YouTube de Alma Norel, se abre en una pestaña nueva">YouTube</a>
+        <a href="https://www.tiktok.com/@alma_norel" target="_blank" rel="noopener" aria-label="TikTok de Alma Norel, se abre en una pestaña nueva">TikTok</a>
+        <a href="https://www.pinterest.com/alma_norel/" target="_blank" rel="noopener" aria-label="Pinterest de Alma Norel, se abre en una pestaña nueva">Pinterest</a>
+        <a href="https://www.facebook.com/profile.php?id=61596446549677" target="_blank" rel="noopener" aria-label="Facebook de Alma Norel, se abre en una pestaña nueva">Facebook</a>
+      </nav>
+    </div>
+  </footer>
+<script>
+(function(){
+  var form=document.getElementById('test');
+  var res=document.getElementById('resultado');
+  var nombres={d:'más diálogo',c:'más calma',t:'más tiempo juntos'};
+  var URL_TEST='https://almanorel.com/blog/en-que-punto-esta-vuestra-relacion-de-pareja.html';
+  function respuestas(){
+    var r=[];
+    for(var i=1;i<=5;i++){var el=form.querySelector('input[name="q'+i+'"]:checked');if(el)r.push(el.value);}
+    return r;
+  }
+  function textoTarjeta(ganadores){
+    var que=ganadores.map(function(g){return nombres[g];}).join(' y ');
+    return 'Acabo de hacer este test sobre cómo estamos en el día a día y nos sale que necesitamos '+que+'. ¿Lo haces tú y comparamos? Son 5 preguntas y 2 minutos 💛\n'+URL_TEST;
+  }
+  function actualizar(avanzar){
+    var r=respuestas();
+    document.getElementById('progreso-texto').textContent=r.length<5?('Pregunta '+(r.length+1)+' de 5'):'¡Listo! Estas son tus 5 respuestas';
+    document.getElementById('progreso-barra').style.width=(r.length*20)+'%';
+    if(r.length<5){res.hidden=true;return;}
+    var n={d:0,c:0,t:0};r.forEach(function(v){n[v]++;});
+    var max=Math.max(n.d,n.c,n.t);
+    var g=['d','c','t'].filter(function(k){return n[k]===max;});
+    ['d','c','t'].forEach(function(k){document.getElementById('perfil-'+k).hidden=g.indexOf(k)<0;});
+    document.getElementById('aviso-empate').hidden=g.length<2;
+    var t=textoTarjeta(g);
+    document.getElementById('texto-tarjeta').value=t;
+    document.getElementById('whatsapp').href='https://wa.me/?text='+encodeURIComponent(t);
+    var primera=!res.hidden;
+    res.hidden=false;
+    if(avanzar&&!primera){res.scrollIntoView({behavior:'smooth',block:'start'});res.focus({preventScroll:true});}
+  }
+  form.addEventListener('change',function(e){
+    actualizar(true);
+    // pasa a la siguiente pregunta que falte
+    var fs=e.target.closest('fieldset');var sig=fs&&fs.nextElementSibling;
+    while(sig&&sig.tagName==='FIELDSET'&&sig.querySelector('input:checked'))sig=sig.nextElementSibling;
+    if(sig&&sig.tagName==='FIELDSET'&&res.hidden){setTimeout(function(){sig.scrollIntoView({behavior:'smooth',block:'center'});},180);}
+  });
+  document.getElementById('copiar').addEventListener('click',function(){
+    var ta=document.getElementById('texto-tarjeta');
+    var ok=function(){var c=document.getElementById('copiado');c.hidden=false;setTimeout(function(){c.hidden=true;},2500);};
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(ta.value).then(ok,function(){ta.select();document.execCommand('copy');ok();});}
+    else{ta.select();document.execCommand('copy');ok();}
+  });
+  document.getElementById('reiniciar').addEventListener('click',function(){
+    form.reset();actualizar(false);window.scrollTo({top:form.getBoundingClientRect().top+window.pageYOffset-20,behavior:'smooth'});
+  });
+  actualizar(false);
+})();
+</script>
+<script data-goatcounter="https://almanorel.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
