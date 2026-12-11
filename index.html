@@ -6,6 +6,7 @@
   <title>Alma Norel · Cuentos para Imaginar y Lecturas para tu camino</title>
   <meta name="description" content="Un blog con espacio para papás y para peques: cuentos con moraleja, crianza y crecimiento personal. Porque crecemos juntos.">
   <link rel="canonical" href="https://almanorel.com/">
+  <link rel="alternate" type="application/rss+xml" title="Alma Norel" href="/feed.xml">
   <meta property="og:title" content="Alma Norel · Cuentos para Imaginar y Lecturas para tu camino">
   <meta property="og:description" content="Un blog con espacio para papás y para peques: cuentos con moraleja, crianza y crecimiento personal. Porque crecemos juntos.">
   <meta property="og:url" content="https://almanorel.com/">
@@ -14,13 +15,58 @@
   <meta name="p:domain_verify" content="a8ac4bedf1becfac412c92e0a3c39682"/>
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://almanorel.com/#website",
+      "url": "https://almanorel.com/",
+      "name": "Alma Norel",
+      "description": "Un blog con espacio para papás y para peques: cuentos con moraleja, crianza y crecimiento personal. Porque crecemos juntos.",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://almanorel.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://almanorel.com/#organization",
+      "name": "Alma Norel",
+      "url": "https://almanorel.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://almanorel.com/assets/favicon.svg"
+      },
+      "email": "hola@almanorel.com",
+      "sameAs": [
+        "https://www.instagram.com/alma_norel/",
+        "https://www.youtube.com/@alma_norel",
+        "https://www.tiktok.com/@alma_norel",
+        "https://www.pinterest.com/alma_norel/",
+        "https://www.facebook.com/profile.php?id=61596446549677"
+      ]
+    }
+  ]
+}
+  </script>
   <style>
   .home-gratis{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;margin:1rem 0}
   .home-gratis a{display:block;text-decoration:none;color:var(--ink);font-weight:700;font-size:.9rem;text-align:center;line-height:1.35}
   .home-gratis img{width:100%;height:auto;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,.1);margin-bottom:.35rem}
   .home-links{padding-left:1.1rem}
+  .home-navidad.card{max-width:40rem;margin:1.35rem auto 0;color:#FFF6E5;border:0;border-top:7px solid var(--star);background:linear-gradient(180deg,var(--night) 0%,var(--night-2) 100%);box-shadow:0 12px 28px rgba(29,43,83,.18)}
+  .home-navidad h2{color:#FFF6E5;text-wrap:balance}
+  .home-navidad p{color:#E9DFC9}
+  .home-navidad .badge{background:var(--star);color:var(--night);border-color:var(--star)}
+  .home-navidad a{color:var(--star);font-weight:800}
+  .home-navidad img{display:block;width:min(168px,70%);height:auto;margin:0 auto .9rem;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.28)}
+  .home-map{margin:.2rem auto 0;max-width:36rem;font-size:.95rem;color:var(--muted)}
+  .home-map a{font-weight:700}
   @media (max-width:560px){.home-gratis{grid-template-columns:1fr 1fr}}
   </style>
+  <meta name="msvalidate.01" content="15A7AB1915164975BAA4FA83EC0C8826" />
 </head>
 <body>
   <main class="wrap" style="padding:3rem 1.25rem;text-align:center">
@@ -28,7 +74,15 @@
     <h1 style="font-family:var(--font-title);font-weight:normal;color:var(--accent)">Un espacio para papás y peques, porque crecemos juntos</h1>
     <a href="/cuentos/ardi-y-la-casita-secreta.html"><img class="home-cover" src="https://m.media-amazon.com/images/I/91RUyeTDWTL._SL1500_.jpg" width="1050" height="1500" decoding="async" alt="Portada de «Ardi y la casita secreta», de Alma Norel" style="display:block;width:100%;max-width:220px;height:auto;margin:1.2rem auto;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.12)"></a>
     <p><a class="btn go" href="https://www.amazon.es/dp/B0HMS285GQ" target="_blank" rel="noopener noreferrer" data-amazon-event="amazon-click/ardi-es">Comprar en Amazon</a></p>
+    <section class="card home-navidad" aria-labelledby="navidad-home">
+      <p class="badge">Estas Navidades</p>
+      <h2 id="navidad-home">Navidad para imaginar</h2>
+      <a href="/cuentos/navidad-para-imaginar.html"><img src="/assets/img/cuentos/navidad-para-imaginar/portada.jpg" width="1000" height="1293" decoding="async" alt="Portada de «Navidad para imaginar», de Alma Norel: Papá Noel saluda en la nieve junto a un reno, un árbol de Navidad y una estrella. En la cinta se lee «12 adivinanzas para colorear: ¿Quién soy?»."></a>
+      <p>Un libro para colorear con dibujos de invierno, doce acertijos «¿Quién soy?» y doce curiosidades para jugar en familia.</p>
+      <p><a href="/cuentos/navidad-para-imaginar.html">Ver el libro</a>. En el blog puedes <a href="/blog/navidad-para-imaginar-acertijos.html">leer los acertijos y ver las páginas interiores</a>.</p>
+    </section>
     <nav class="doors doors-home" aria-label="Secciones principales"><a href="/cuentos/">Cuentos para Imaginar</a><a href="/lecturas/">Lecturas para tu camino</a><a href="/blog/">Blog</a></nav>
+    <p class="home-map"><a href="/descubre/">Descubre</a>, un mapa breve con artículos, láminas y libros.</p>
     <section class="card" aria-labelledby="personalizado-home" style="max-width:34rem;margin:1.5rem auto;background:var(--green-soft);border:1.5px solid var(--green)">
       <p class="badge">Regalo</p>
       <h2 id="personalizado-home" style="font-family:var(--font-title);font-weight:normal;color:var(--green)">Cuentos personalizados: un regalo con su propia historia</h2>
@@ -40,10 +94,10 @@
       <p class="badge">Gratis</p>
       <h2 id="gratis-home" style="font-family:var(--font-title);font-weight:normal;color:var(--green);text-align:center">Para leer, escuchar y colorear, gratis</h2>
       <div class="home-gratis">
-        <a href="/cuentos/por-que-los-osos-tienen-la-cola-corta.html"><img src="/assets/img/cuentos/osos/portada.jpg" width="805" height="1200" loading="lazy" decoding="async" alt="">¿Por qué los osos tienen la cola corta? <small>· con audio</small></a>
-        <a href="/cuentos/la-lluvia-de-brinca-saltica-y-pluma.html"><img src="/assets/img/cuentos/brinca/portada.jpg" width="805" height="1200" loading="lazy" decoding="async" alt="">La lluvia de Brinca, Sáltica y Pluma</a>
-        <a href="/cuentos/el-leon-y-el-raton.html"><img src="/assets/img/cuentos/raton/portada.jpg" width="805" height="1200" loading="lazy" decoding="async" alt="">El león y el ratón</a>
-        <a href="/cuentos/el-leon-y-el-jabali.html"><img src="/assets/img/cuentos/jabali/portada.jpg" width="805" height="1200" loading="lazy" decoding="async" alt="">El león y el jabalí</a>
+        <a href="/cuentos/por-que-los-osos-tienen-la-cola-corta.html"><img src="/assets/img/cuentos/osos/portada.jpg" width="805" height="1200" loading="lazy" decoding="async" alt="Portada del cuento «¿Por qué los osos tienen la cola corta?»: una zorra sobre un montón de peces le da un consejo a un gran oso pardo.">¿Por qué los osos tienen la cola corta? <small>· con audio</small></a>
+        <a href="/cuentos/la-lluvia-de-brinca-saltica-y-pluma.html"><img src="/assets/img/cuentos/brinca/portada.jpg" width="805" height="1200" loading="lazy" decoding="async" alt="Portada del cuento «La lluvia de Brinca, Sáltica y Pluma»: una ardilla con una gota en la nariz junto a un roble, un cisne en el lago y una rana en una piedra.">La lluvia de Brinca, Sáltica y Pluma</a>
+        <a href="/cuentos/el-leon-y-el-raton.html"><img src="/assets/img/cuentos/raton/portada.jpg" width="805" height="1200" loading="lazy" decoding="async" alt="Portada del cuento «El león y el ratón»: un gran león tumbado bajo un árbol mira a un ratoncito sentado sobre su pata.">El león y el ratón</a>
+        <a href="/cuentos/el-leon-y-el-jabali.html"><img src="/assets/img/cuentos/jabali/portada.jpg" width="805" height="1200" loading="lazy" decoding="async" alt="Portada del cuento «El león y el jabalí»: un león y un jabalí descansan junto a un charco mientras unos buitres vuelan sobre ellos.">El león y el jabalí</a>
       </div>
       <ul class="home-links">
         <li><a href="/laminas-ardi/"><strong>Veinte láminas de Ardi para colorear</strong></a>, en A4 para imprimir.</li>
@@ -63,6 +117,7 @@
     <div class="wrap">
       <p>Como afiliada de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables.</p>
       <p>almanorel.com es un sitio de ASSET TOKEN SOLUTIONS LLC · 30 N Gould St Ste N, Sheridan, WY 82801 (EE. UU.)</p>
+      <p><a href="/descubre/">Descubre</a></p>
       <nav class="footer-legal" aria-label="Información legal">
         <a href="/aviso-legal/">Aviso legal</a>
         <a href="/politica-de-privacidad/">Política de privacidad</a>
