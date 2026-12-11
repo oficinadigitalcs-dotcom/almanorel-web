@@ -35,8 +35,33 @@
   .btn-alt{background:#fff;color:var(--green);box-shadow:none;border:2px solid var(--green)}
   .btn-alt:hover{background:var(--green);color:#fff;box-shadow:none}
   .lamina-libros .buttons{justify-content:center}
+  .sigue{margin:1rem 0 0}
+  .libros-grid{display:grid;gap:1.1rem;margin-top:1.05rem}
+  .libro{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:1rem .9rem 1.15rem;text-align:center;min-width:0}
+  .libro h3{font-family:var(--font-title);font-weight:700;font-size:1.35rem;line-height:1.25;margin:.15rem 0 .4rem;color:var(--green)}
+  .libro picture{display:block}
+  .libro .cover{display:block;width:min(100%,280px);height:auto;margin:0 auto .85rem;border-radius:14px;box-shadow:0 8px 20px rgba(38,34,29,.14)}
+  .libro-buys{display:grid;gap:.5rem;margin-top:.9rem}
+  .libro-buys .btn{width:100%;max-width:none;min-height:48px;display:flex;align-items:center;justify-content:center;padding:.8rem 1rem;font-size:1.02rem;line-height:1.25;white-space:normal;text-align:center}
+  .libro-buys .btn::after{content:" →"}
+  .tiendas-nota{margin:1rem 0 0;color:var(--muted);font-size:.95rem}
+  #rincon-padres{border-top-color:var(--terra)}
+  .rincon-grid{display:grid;gap:1rem;margin-top:1.05rem}
+  a.rincon-card{display:flex;flex-direction:column;min-width:0;text-decoration:none;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+  a.rincon-card:hover{color:inherit;border-color:var(--green)}
+  a.rincon-card:hover h3{color:var(--terra-dark)}
+  .rincon-card .foto{position:relative;display:block;aspect-ratio:4/3;overflow:hidden;background:var(--bg-2)}
+  .rincon-card .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%}
+  .rincon-card.izq .foto img{object-position:18% center}
+  .rincon-card h3{font-family:var(--font-title);font-weight:700;font-size:1.22rem;line-height:1.28;margin:0;padding:.85rem .95rem .3rem;color:var(--green)}
+  .rincon-card p{font-size:.98rem;line-height:1.5;margin:0;padding:0 .95rem .35rem;color:var(--ink)}
+  .rincon-more{display:inline-block;margin:.2rem .95rem 1rem;font-weight:800;color:var(--terra-dark)}
+  .rincon-mas{margin:1.15rem 0 0}
   @media (min-width:760px){
     .lamina-grid{grid-template-columns:1fr 1fr;gap:1.25rem}
+    .libros-grid{grid-template-columns:1fr 1fr;gap:1.25rem;align-items:start}
+    .libro .cover{width:min(100%,260px)}
+    .rincon-grid{grid-template-columns:1fr 1fr}
   }
   </style>
 </head>
@@ -67,6 +92,7 @@
           <li><a href="#extra">Extra</a></li>
         </ul>
       </nav>
+      <p class="sigue">Cuando terminéis de colorear, más abajo están <a href="#libros-publicados">los libros en Amazon</a> y <a href="#rincon-padres">un rincón para mamá y papá</a>.</p>
     </article>
 
     <section id="casita" class="card" aria-labelledby="casita-t">
@@ -341,6 +367,43 @@
       </div>
     </section>
 
+    <section id="libros-publicados" class="card" aria-labelledby="libros-publicados-t">
+      <span class="badge">A la venta</span>
+      <h2 id="libros-publicados-t">Los libros en Amazon</h2>
+      <p>Las láminas de esta página siguen siendo gratis. Estos dos libros están a la venta en Amazon: elige la tienda de tu país.</p>
+      <div class="libros-grid">
+        <article class="libro">
+          <h3>Ardi y la casita secreta</h3>
+          <picture>
+            <source type="image/webp" srcset="../assets/img/libros/ardi-y-la-casita-secreta.webp">
+            <img class="cover" src="../assets/img/libros/ardi-y-la-casita-secreta.jpg" width="800" height="1144" loading="lazy" decoding="async" alt="Portada de «Ardi y la casita secreta», de Alma Norel. El título va en negro sobre blanco y, debajo, Ardi está sentada en una rama frente a la casita de madera en el árbol.">
+          </picture>
+          <p>Un cuento sobre la curiosidad y la calma. Tapa blanda, para peques de 4 a 8 años.</p>
+          <div class="libro-buys">
+            <a class="btn go" href="https://www.amazon.es/dp/B0HMS285GQ?tag=almanorel-21" target="_blank" rel="nofollow sponsored noopener" aria-label="Comprar «Ardi y la casita secreta» en Amazon España">Comprar en España</a>
+            <a class="btn btn-alt" href="https://www.amazon.com.mx/dp/B0HMS285GQ?tag=almanorel-21" target="_blank" rel="nofollow sponsored noopener" aria-label="Comprar «Ardi y la casita secreta» en Amazon México">Comprar en México</a>
+            <a class="btn btn-alt" href="https://www.amazon.com/dp/B0HMS285GQ?tag=almanorel-21" target="_blank" rel="nofollow sponsored noopener" aria-label="Comprar «Ardi y la casita secreta» en Amazon internacional">Comprar internacional</a>
+          </div>
+          <p class="ficha"><a href="../cuentos/ardi-y-la-casita-secreta.html">Ver la ficha del cuento</a></p>
+        </article>
+        <article class="libro">
+          <h3>Navidad para imaginar</h3>
+          <picture>
+            <source type="image/webp" srcset="../assets/img/libros/navidad-para-imaginar.webp">
+            <img class="cover" src="../assets/img/libros/navidad-para-imaginar.jpg" width="800" height="1044" loading="lazy" decoding="async" alt="Portada de «Navidad para imaginar: libro para colorear con acertijos», de Alma Norel. Papá Noel saluda en la nieve junto a un reno, un árbol de Navidad y una estrella. En la cinta se lee «12 adivinanzas para colorear: ¿Quién soy?».">
+          </picture>
+          <p>Libro para colorear con acertijos. Tapa blanda, para disfrutar en familia.</p>
+          <div class="libro-buys">
+            <a class="btn go" href="https://www.amazon.es/dp/B0HN1SMB52?tag=almanorel-21" target="_blank" rel="nofollow sponsored noopener" aria-label="Comprar «Navidad para imaginar» en Amazon España">Comprar en España</a>
+            <a class="btn btn-alt" href="https://www.amazon.com.mx/dp/B0HN1SMB52?tag=almanorel-21" target="_blank" rel="nofollow sponsored noopener" aria-label="Comprar «Navidad para imaginar» en Amazon México">Comprar en México</a>
+            <a class="btn btn-alt" href="https://www.amazon.com/dp/B0HN1SMB52?tag=almanorel-21" target="_blank" rel="nofollow sponsored noopener" aria-label="Comprar «Navidad para imaginar» en Amazon internacional">Comprar internacional</a>
+          </div>
+          <p class="ficha"><a href="../cuentos/navidad-para-imaginar.html">Ver la ficha del libro</a></p>
+        </article>
+      </div>
+      <p class="tiendas-nota">España abre Amazon.es. México abre Amazon.com.mx. Internacional abre Amazon.com, para Argentina, Chile y otros países.</p>
+    </section>
+
     <section class="card lamina-libros" aria-labelledby="libros-t">
       <h2 id="libros-t">El cuento de Ardi</h2>
       <p>Ardi es la protagonista de «Ardi y la casita secreta», de Alma Norel. El cuento está en Amazon en Kindle y en tapa blanda. En el <a href="../blog/">blog</a> hay material para descargar y también material a la venta.</p>
@@ -348,6 +411,59 @@
         <a class="btn go" href="https://a.co/d/0fxyrECp" target="_blank" rel="nofollow sponsored noopener">Kindle</a>
         <a class="btn go" href="https://a.co/d/0hLCdbha" target="_blank" rel="nofollow sponsored noopener">Tapa blanda</a>
       </div>
+    </section>
+
+    <section id="rincon-padres" class="card" aria-labelledby="rincon-padres-t">
+      <h2 id="rincon-padres-t">Un rincón para mamá y papá</h2>
+      <p>Mientras colorean, aquí tienes lecturas cortas para ti: la educación en casa, las creencias que se heredan, el miedo y la pareja. Para cuando tengas un rato tranquilo.</p>
+      <div class="rincon-grid">
+        <a class="rincon-card" href="../blog/candado-invisible-creencias-hijos.html">
+          <picture class="foto">
+            <source type="image/webp" srcset="../assets/img/blog/candado-invisible-creencias-hijos/cabecera.webp">
+            <img src="../assets/img/blog/candado-invisible-creencias-hijos/cabecera.jpg" width="800" height="800" loading="lazy" decoding="async" alt="Dibujo a lápiz, en blanco y negro, de una madre arrodillada en la cocina que abraza a su hijo pequeño mientras él llora apoyado en su hombro.">
+          </picture>
+          <h3>El candado invisible (II): las creencias que heredamos y transmitimos a nuestros hijos</h3>
+          <p>«Come y calla», «Los hombres no lloran», «Pórtate bien»: las frases que repetimos en casa y lo que enseñan.</p>
+          <span class="rincon-more">Leer</span>
+        </a>
+        <a class="rincon-card izq" href="../blog/deberes-no-perfectos.html">
+          <picture class="foto">
+            <source type="image/webp" srcset="../assets/img/blog/deberes-no-perfectos/cabecera.webp">
+            <img src="../assets/img/blog/deberes-no-perfectos/cabecera.jpg" width="1200" height="675" loading="lazy" decoding="async" alt="Dibujo a lápiz de un niño sentado a la mesa junto a la ventana, con la barbilla en la mano y el lápiz en la boca, pensando.">
+          </picture>
+          <h3>Los deberes no son para que salgan perfectos</h3>
+          <p>Tres maneras de vivir los deberes en casa y cómo acompañar sin hacérselos.</p>
+          <span class="rincon-more">Leer</span>
+        </a>
+        <a class="rincon-card izq" href="../blog/el-miedo-lo-que-traemos-al-nacer-1.html">
+          <picture class="foto">
+            <source type="image/webp" srcset="../assets/img/blog/el-miedo-lo-que-traemos-al-nacer-1/cabecera.webp">
+            <img src="../assets/img/blog/el-miedo-lo-que-traemos-al-nacer-1/cabecera.jpg" width="1200" height="675" loading="lazy" decoding="async" alt="Dibujo a lápiz de un bebé dando sus primeros pasos en un salón luminoso, con los brazos abiertos y riéndose.">
+          </picture>
+          <h3>El miedo: lo que traemos al nacer (parte 1)</h3>
+          <p>El miedo no es un defecto: los cuatro miedos con los que nacemos y los que aprendemos de tanto «cuidado».</p>
+          <span class="rincon-more">Leer</span>
+        </a>
+        <a class="rincon-card izq" href="../blog/en-que-punto-esta-vuestra-relacion-de-pareja.html">
+          <picture class="foto">
+            <source type="image/webp" srcset="../assets/img/blog/test-pareja/cabecera.webp">
+            <img src="../assets/img/blog/test-pareja/cabecera.jpg" width="1200" height="675" loading="lazy" decoding="async" alt="Dibujo a lápiz en escala de grises de una pareja sentada en el sofá de casa, tomados de la mano y mirándose con una sonrisa tranquila.">
+          </picture>
+          <h3>¿En qué punto está vuestra relación de pareja?</h3>
+          <p>Cinco preguntas, dos minutos y un resultado al momento: diálogo, calma o más tiempo juntos.</p>
+          <span class="rincon-more">Leer</span>
+        </a>
+        <a class="rincon-card" href="../blog/candado-invisible-creencias-amor.html">
+          <picture class="foto">
+            <source type="image/webp" srcset="../assets/img/blog/candado-invisible-creencias-amor/cabecera.webp">
+            <img src="../assets/img/blog/candado-invisible-creencias-amor/cabecera.jpg" width="800" height="800" loading="lazy" decoding="async" alt="Dibujo a lápiz, en blanco y negro, de una pareja de mediana edad abrazada: ella cierra los ojos apoyada en su pecho y él la rodea con los brazos, sonriendo.">
+          </picture>
+          <h3>El candado invisible (I): las creencias que condicionan nuestra manera de amar</h3>
+          <p>Las creencias heredadas condicionan nuestra manera de amar: las frases que damos por ciertas en la pareja.</p>
+          <span class="rincon-more">Leer</span>
+        </a>
+      </div>
+      <p class="rincon-mas"><a href="../blog/">Más lecturas en el blog</a></p>
     </section>
   </main>
   <footer class="site-footer">
