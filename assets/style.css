@@ -134,7 +134,21 @@ html{scroll-behavior:smooth}
 .legal-doc{text-align:left;max-width:42rem;margin:1.25rem auto 0}
 .legal-doc h2{margin-top:1.7rem}
 .legal-doc h2:first-child{margin-top:0}
+.legal-doc .table-scroll{max-width:100%;margin:1rem 0;overflow-x:auto;-webkit-overflow-scrolling:touch}
 .legal-doc table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.95rem}
+.legal-doc .table-scroll table{min-width:32rem;margin:0}
+@media (max-width:640px){
+  .legal-doc .table-scroll{overflow:visible}
+  .legal-doc .table-scroll table{min-width:0}
+  .legal-doc .table-scroll thead{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  .legal-doc .table-scroll table,
+  .legal-doc .table-scroll tbody,
+  .legal-doc .table-scroll tr,
+  .legal-doc .table-scroll td{display:block;width:auto}
+  .legal-doc .table-scroll tr{margin:0 0 .85rem;padding:.8rem .9rem;background:var(--bg);border:1px solid var(--line);border-radius:14px}
+  .legal-doc .table-scroll td{border:0;padding:.15rem 0 .5rem}
+  .legal-doc .table-scroll td::before{content:attr(data-label);display:block;margin-bottom:.1rem;font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--terra-ink)}
+}
 .legal-doc th,.legal-doc td{border:1px solid var(--line,#e6e1d9);padding:.45rem .6rem;text-align:left;vertical-align:top}
 .legal-doc th{background:var(--green-soft);font-weight:700}
 .legal-doc ol,.legal-doc ul{padding-left:1.25rem}
@@ -227,3 +241,15 @@ html{scroll-behavior:smooth}
 .post .related-posts h2,.related-posts h2{margin:0;font-size:1.28rem;line-height:1.25}
 .series-more{margin:.85rem 0 0}
 .series-more a{display:inline-flex;align-items:center;min-height:44px;font-weight:800}
+
+/* Newsletter (Brevo): la caja no debe desbordar el móvil ni recortar el formulario */
+.newsletter-box,.newsletter-page{max-width:40rem;margin-left:auto;margin-right:auto;overflow:hidden;text-align:center}
+.newsletter-page{margin-top:1.25rem}
+.newsletter-box p,.newsletter-page p{max-width:36rem;margin-left:auto;margin-right:auto}
+.newsletter-embed{width:100%;max-width:540px;margin:.35rem auto 0;overflow:hidden}
+.newsletter-embed iframe{display:block;width:100%;max-width:100%;height:600px;margin:0 auto;border:0;background:transparent}
+.newsletter-fallback,.newsletter-note{color:var(--muted);font-size:.95rem}
+.newsletter-invite{margin:1.25rem 0 0;padding:.95rem 1rem;background:var(--green-soft);border:1px solid #C9E2BF;border-radius:16px;text-align:left}
+@media (max-width:560px){
+  .newsletter-embed iframe{height:820px}
+}
