@@ -247,9 +247,9 @@ html{scroll-behavior:smooth}
 .newsletter-page{margin-top:1.25rem}
 .newsletter-box p,.newsletter-page p{max-width:36rem;margin-left:auto;margin-right:auto}
 .newsletter-embed{width:100%;max-width:540px;margin:.35rem auto 0;overflow:hidden}
-.newsletter-embed iframe{display:block;width:100%;max-width:100%;height:340px;margin:0 auto;border:0;background:transparent}
+.newsletter-embed iframe{display:block;width:100%;max-width:100%;height:600px;margin:0 auto;border:0;background:transparent}
 .newsletter-fallback,.newsletter-note{color:var(--muted);font-size:.95rem}
 .newsletter-invite{margin:1.25rem 0 0;padding:.95rem 1rem;background:var(--green-soft);border:1px solid #C9E2BF;border-radius:16px;text-align:left}
 @media (max-width:560px){
-  .newsletter-embed iframe{height:560px}
+  .newsletter-embed iframe{height:820px}
 }
