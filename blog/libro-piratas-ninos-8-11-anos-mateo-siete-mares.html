@@ -30,7 +30,17 @@
   .btn.go::after{content:" →"}
   .aviso-estacional{margin:1.4rem 0 1.6rem;padding:1.05rem 1.2rem;background:var(--sun-soft);border:2px solid var(--sun);border-radius:18px;box-shadow:0 5px 0 -2px #E5CF86}
   .aviso-estacional p{margin:0}
-  .compra-botones{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.1rem 0 1.5rem}
+  .compra{margin:1.35rem 0 1.5rem;padding:1rem .8rem 1.1rem;background:var(--bg);border:1px solid var(--line);border-radius:18px;text-align:center}
+  .compra h2,.compra h3{margin-top:0}
+  .compra > p{margin-left:auto;margin-right:auto;max-width:38rem}
+  .compra .format{margin:.95rem 0 .4rem;font-size:.82rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--terra-ink)}
+  .compra .format:first-of-type{margin-top:.15rem}
+  .stores{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem}
+  .store{display:flex;align-items:center;justify-content:center;min-height:2.9rem;padding:.45rem .3rem;border-radius:999px;background:var(--terra-dark);color:#fff;font-weight:800;font-size:.78rem;line-height:1.15;text-align:center;text-decoration:none;box-shadow:0 3px 0 #7E3322}
+  .store:hover{background:var(--green);color:#fff;box-shadow:0 3px 0 var(--green-deep)}
+  .store.alt{background:#fff;color:var(--green);box-shadow:none;border:2px solid var(--green)}
+  .store.alt:hover{background:var(--green);color:#fff}
+  @media (min-width:760px){.store{font-size:.92rem}}
   </style>
   <script type="application/ld+json">
 {
@@ -78,7 +88,7 @@
       <p class="brand-kicker">Alma Norel</p>
       <h1>Libro de aventuras de piratas para niños de 8 a 11 años con acertijos y actividades</h1>
       <p class="subtitle">Mateo y el Secreto de los Siete Mares: una travesía para descubrir que el verdadero tesoro no se guarda en ningún cofre</p>
-      <nav class="toc" aria-label="Secciones"><ul><li><a href="/cuentos/">Los cuentos</a></li><li><a href="/blog/">Blog</a></li><li><a href="/cuentos/#contacto">Contacto</a></li></ul></nav>
+      <nav class="toc" aria-label="Secciones"><ul><li><a href="/cuentos/">Los cuentos</a></li><li><a href="/blog/">Blog</a></li><li><a href="/contacto/">Contacto</a></li></ul></nav>
     </div>
   </header>
   <main id="contenido" class="wrap">
@@ -123,11 +133,22 @@
 
       <p>Sirve para un cumpleaños, para un viaje o simplemente porque sí.</p>
 
-      <h2>¡Sube a bordo, grumete!</h2>
-      <div class="compra-botones">
-        <a class="btn go" href="https://www.amazon.es/dp/B0HWYRYJFD" target="_blank" rel="noopener noreferrer" data-amazon-event="amazon-click/mateo-tapa-blanda-es">Comprar en tapa blanda en Amazon.es</a>
-        <a class="btn go" href="https://www.amazon.es/dp/B0HWYLQ1Q5" target="_blank" rel="noopener noreferrer" data-amazon-event="amazon-click/mateo-kindle-es">Leer en Kindle (también en Kindle Unlimited) en Amazon.es</a>
-      </div>
+      <section class="compra" aria-labelledby="compra-mateo">
+        <h2 id="compra-mateo">¡Sube a bordo, grumete!</h2>
+        <p>Elige la tienda de tu país. En tapa blanda, para disfrutar las ilustraciones y completar el Cuaderno de Bitácora. En Kindle, también incluido en Kindle Unlimited.</p>
+        <p class="format">Tapa blanda</p>
+        <div class="stores">
+          <a class="store" href="https://www.amazon.es/dp/B0HWYRYJFD" target="_blank" rel="noopener noreferrer" aria-label="Comprar «Mateo y el Secreto de los Siete Mares» en tapa blanda, Amazon España" data-amazon-event="amazon-click/mateo-tapa-blanda-es">España</a>
+          <a class="store" href="https://www.amazon.com.mx/dp/B0HWYRYJFD" target="_blank" rel="noopener noreferrer" aria-label="Comprar «Mateo y el Secreto de los Siete Mares» en tapa blanda, Amazon México" data-amazon-event="amazon-click/mateo-tapa-blanda-mx">México</a>
+          <a class="store" href="https://www.amazon.com/dp/B0HWYRYJFD" target="_blank" rel="noopener noreferrer" aria-label="Comprar «Mateo y el Secreto de los Siete Mares» en tapa blanda, Amazon internacional" data-amazon-event="amazon-click/mateo-tapa-blanda-int">Internacional</a>
+        </div>
+        <p class="format">Kindle (y Kindle Unlimited)</p>
+        <div class="stores">
+          <a class="store alt" href="https://www.amazon.es/dp/B0HWYLQ1Q5" target="_blank" rel="noopener noreferrer" aria-label="Leer «Mateo y el Secreto de los Siete Mares» en Kindle, Amazon España" data-amazon-event="amazon-click/mateo-kindle-es">España</a>
+          <a class="store alt" href="https://www.amazon.com.mx/dp/B0HWYLQ1Q5" target="_blank" rel="noopener noreferrer" aria-label="Leer «Mateo y el Secreto de los Siete Mares» en Kindle, Amazon México" data-amazon-event="amazon-click/mateo-kindle-mx">México</a>
+          <a class="store alt" href="https://www.amazon.com/dp/B0HWYLQ1Q5" target="_blank" rel="noopener noreferrer" aria-label="Leer «Mateo y el Secreto de los Siete Mares» en Kindle, Amazon internacional" data-amazon-event="amazon-click/mateo-kindle-int">Internacional</a>
+        </div>
+      </section>
 
       <p class="back-links"><a href="/blog/">← Volver al blog</a> · <a href="/cuentos/">Ver los cuentos</a></p>
     </article>
@@ -141,11 +162,11 @@
         <a href="/politica-de-privacidad/">Política de privacidad</a>
         <a href="/condiciones-de-venta/">Condiciones de venta</a>
         <a href="/sobre-mi/">Sobre mí</a>
+        <a href="/contacto/">Contacto</a>
         <a href="/newsletter/">Newsletter</a>
       </nav>
       <nav class="footer-social" aria-label="Redes de Alma Norel">
         <a href="https://www.instagram.com/alma_norel/" target="_blank" rel="noopener" aria-label="Instagram de Alma Norel, se abre en una pestaña nueva">Instagram</a>
-        <a href="https://www.youtube.com/@alma_norel" target="_blank" rel="noopener" aria-label="YouTube de Alma Norel, se abre en una pestaña nueva">YouTube</a>
         <a href="https://www.tiktok.com/@alma_norel" target="_blank" rel="noopener" aria-label="TikTok de Alma Norel, se abre en una pestaña nueva">TikTok</a>
         <a href="https://www.pinterest.com/alma_norel/" target="_blank" rel="noopener" aria-label="Pinterest de Alma Norel, se abre en una pestaña nueva">Pinterest</a>
         <a href="https://www.facebook.com/profile.php?id=61596446549677" target="_blank" rel="noopener" aria-label="Facebook de Alma Norel, se abre en una pestaña nueva">Facebook</a>

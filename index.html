@@ -42,7 +42,6 @@
       "email": "hola@almanorel.com",
       "sameAs": [
         "https://www.instagram.com/alma_norel/",
-        "https://www.youtube.com/@alma_norel",
         "https://www.tiktok.com/@alma_norel",
         "https://www.pinterest.com/alma_norel/",
         "https://www.facebook.com/profile.php?id=61596446549677"
@@ -52,45 +51,97 @@
 }
   </script>
   <style>
+  .home-books{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;max-width:48rem;margin:1.5rem auto 0;text-align:center}
+  .home-book{display:flex;flex-direction:column;justify-content:space-between;margin:0}
+  .home-book h2{font-family:var(--font-title);font-weight:normal;font-size:1.35rem;margin:.35rem 0 .25rem;color:var(--ink)}
+  .home-book .book-cover{display:block;width:100%;max-width:190px;height:auto;margin:.6rem auto .9rem;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+  .home-book .book-desc{font-size:.95rem;color:var(--muted);margin:.25rem 0 .75rem}
+  .home-book .format{margin:.7rem 0 .35rem;font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--terra-ink)}
+  .stores{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.35rem}
+  .store{display:flex;align-items:center;justify-content:center;min-height:2.55rem;padding:.35rem .25rem;border-radius:999px;background:var(--terra-dark);color:#fff;font-weight:800;font-size:.78rem;line-height:1.15;text-align:center;text-decoration:none;box-shadow:0 3px 0 #7E3322}
+  .store:hover{background:var(--green);color:#fff;box-shadow:0 3px 0 var(--green-deep)}
+  .store.alt{background:#fff;color:var(--green);box-shadow:none;border:2px solid var(--green)}
+  .store.alt:hover{background:var(--green);color:#fff}
+  .home-book .book-more{margin:.85rem 0 0;font-size:.92rem}
   .home-gratis{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;margin:1rem 0}
   .home-gratis a{display:block;text-decoration:none;color:var(--ink);font-weight:700;font-size:.9rem;text-align:center;line-height:1.35}
   .home-gratis img{width:100%;height:auto;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,.1);margin-bottom:.35rem}
   .home-links{padding-left:1.1rem}
-  .home-navidad.card{max-width:40rem;margin:1.35rem auto 0;color:#FFF6E5;border:0;border-top:7px solid var(--star);background:linear-gradient(180deg,var(--night) 0%,var(--night-2) 100%);box-shadow:0 12px 28px rgba(29,43,83,.18)}
-  .home-navidad h2{color:#FFF6E5;text-wrap:balance}
-  .home-navidad p{color:#E9DFC9}
-  .home-navidad .badge{background:var(--star);color:var(--night);border-color:var(--star)}
-  .home-navidad a{color:var(--star);font-weight:800}
-  .home-navidad img{display:block;width:min(168px,70%);height:auto;margin:0 auto .9rem;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.28)}
   .home-map{margin:.2rem auto 0;max-width:36rem;font-size:.95rem;color:var(--muted)}
   .home-map a{font-weight:700}
+  .home-latest{max-width:38rem;margin-left:auto;margin-right:auto;text-align:left}
+  .home-latest h2{text-align:center}
+  .home-latest .badge{display:inline-block}
+  .home-latest-list{margin:.9rem 0 1rem;padding-left:1.15rem}
+  .home-latest-list li{margin:.45rem 0}
+  @media (max-width:720px){.home-books{grid-template-columns:1fr}}
   @media (max-width:560px){.home-gratis{grid-template-columns:1fr 1fr}}
   </style>
-  <meta name="msvalidate.01" content="15A7AB1915164975BAA4FA83EC0C8826" />
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7646247166947572" crossorigin="anonymous"></script>
 </head>
 <body>
   <main class="wrap" style="padding:3rem 1.25rem;text-align:center">
     <p class="brand-kicker">Alma Norel</p>
     <h1 style="font-family:var(--font-title);font-weight:normal;color:var(--accent)">Un espacio para papás y peques, porque crecemos juntos</h1>
-    <a href="/cuentos/ardi-y-la-casita-secreta.html"><img class="home-cover" src="https://m.media-amazon.com/images/I/91RUyeTDWTL._SL1500_.jpg" width="1050" height="1500" decoding="async" alt="Portada de «Ardi y la casita secreta», de Alma Norel" style="display:block;width:100%;max-width:220px;height:auto;margin:1.2rem auto;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.12)"></a>
-    <p><a class="btn go" href="https://www.amazon.es/dp/B0HMS285GQ" target="_blank" rel="noopener noreferrer" data-amazon-event="amazon-click/ardi-es">Comprar en Amazon</a></p>
-    <section class="card home-navidad" aria-labelledby="navidad-home">
-      <p class="badge">Estas Navidades</p>
-      <h2 id="navidad-home">Navidad para imaginar</h2>
-      <a href="/cuentos/navidad-para-imaginar.html"><img src="/assets/img/cuentos/navidad-para-imaginar/portada.jpg" width="1000" height="1293" decoding="async" alt="Portada de «Navidad para imaginar», de Alma Norel: Papá Noel saluda en la nieve junto a un reno, un árbol de Navidad y una estrella. En la cinta se lee «12 adivinanzas para colorear: ¿Quién soy?»."></a>
-      <p>Un libro para colorear con dibujos de invierno, doce acertijos «¿Quién soy?» y doce curiosidades para jugar en familia.</p>
-      <p><a href="/cuentos/navidad-para-imaginar.html">Ver el libro</a>. En el blog puedes <a href="/blog/navidad-para-imaginar-acertijos.html">leer los acertijos y ver las páginas interiores</a>.</p>
+
+    <section class="home-books" aria-label="Libros de Alma Norel en Amazon">
+      <article class="card home-book" aria-labelledby="home-ardi-t">
+        <div>
+          <p class="badge">De 2 a 6 años</p>
+          <h2 id="home-ardi-t">Ardi y la casita secreta</h2>
+          <a href="/cuentos/ardi-y-la-casita-secreta.html"><img class="book-cover" src="https://m.media-amazon.com/images/I/91RUyeTDWTL._SL1500_.jpg" width="1050" height="1500" decoding="async" alt="Portada de «Ardi y la casita secreta», de Alma Norel"></a>
+          <p class="book-desc">Un cuento ilustrado para bajar el ritmo antes de dormir: curiosidad, calma y pequeños descubrimientos en el bosque.</p>
+        </div>
+        <div>
+          <p class="format">Tapa blanda</p>
+          <div class="stores">
+            <a class="store" href="https://www.amazon.es/dp/B0HMS285GQ" target="_blank" rel="noopener noreferrer" aria-label="Comprar «Ardi y la casita secreta» en tapa blanda, Amazon España" data-amazon-event="amazon-click/ardi-es">España</a>
+            <a class="store" href="https://www.amazon.com.mx/dp/B0HMS285GQ" target="_blank" rel="noopener noreferrer" aria-label="Comprar «Ardi y la casita secreta» en tapa blanda, Amazon México" data-amazon-event="amazon-click/ardi-mx">México</a>
+            <a class="store" href="https://www.amazon.com/dp/B0HMS285GQ" target="_blank" rel="noopener noreferrer" aria-label="Comprar «Ardi y la casita secreta» en tapa blanda, Amazon internacional" data-amazon-event="amazon-click/ardi-int">Internacional</a>
+          </div>
+          <p class="format">Kindle</p>
+          <div class="stores">
+            <a class="store alt" href="https://www.amazon.es/dp/B0HMRL5GTC" target="_blank" rel="noopener noreferrer" aria-label="Comprar «Ardi y la casita secreta» en Kindle, Amazon España" data-amazon-event="amazon-click/ardi-kindle-es">España</a>
+            <a class="store alt" href="https://www.amazon.com.mx/dp/B0HMRL5GTC" target="_blank" rel="noopener noreferrer" aria-label="Comprar «Ardi y la casita secreta» en Kindle, Amazon México" data-amazon-event="amazon-click/ardi-kindle-mx">México</a>
+            <a class="store alt" href="https://www.amazon.com/dp/B0HMRL5GTC" target="_blank" rel="noopener noreferrer" aria-label="Comprar «Ardi y la casita secreta» en Kindle, Amazon internacional" data-amazon-event="amazon-click/ardi-kindle-int">Internacional</a>
+          </div>
+          <p class="book-more"><a href="/cuentos/ardi-y-la-casita-secreta.html"><strong>Ver ficha y páginas interiores →</strong></a></p>
+        </div>
+      </article>
+
+      <article class="card home-book" aria-labelledby="home-mateo-t">
+        <div>
+          <p class="badge">De 8 a 11 años</p>
+          <h2 id="home-mateo-t">Mateo y el Secreto de los Siete Mares</h2>
+          <a href="/blog/libro-piratas-ninos-8-11-anos-mateo-siete-mares.html">
+            <picture>
+              <source type="image/webp" srcset="/assets/img/blog/mateo-siete-mares/portada-card.webp">
+              <img class="book-cover" src="/assets/img/blog/mateo-siete-mares/portada-card.jpg" width="1000" height="977" decoding="async" alt="Portada en 3D de «Mateo y el Secreto de los Siete Mares», de Alma Norel">
+            </picture>
+          </a>
+          <p class="book-desc">10 capítulos cortos de aventura pirata, 15 ilustraciones a lápiz, Cuaderno de Bitácora con acertijos y Certificado de Grumete.</p>
+        </div>
+        <div>
+          <p class="format">Tapa blanda</p>
+          <div class="stores">
+            <a class="store" href="https://www.amazon.es/dp/B0HWYRYJFD" target="_blank" rel="noopener noreferrer" aria-label="Comprar «Mateo y el Secreto de los Siete Mares» en tapa blanda, Amazon España" data-amazon-event="amazon-click/mateo-tapa-blanda-es">España</a>
+            <a class="store" href="https://www.amazon.com.mx/dp/B0HWYRYJFD" target="_blank" rel="noopener noreferrer" aria-label="Comprar «Mateo y el Secreto de los Siete Mares» en tapa blanda, Amazon México" data-amazon-event="amazon-click/mateo-tapa-blanda-mx">México</a>
+            <a class="store" href="https://www.amazon.com/dp/B0HWYRYJFD" target="_blank" rel="noopener noreferrer" aria-label="Comprar «Mateo y el Secreto de los Siete Mares» en tapa blanda, Amazon internacional" data-amazon-event="amazon-click/mateo-tapa-blanda-int">Internacional</a>
+          </div>
+          <p class="format">Kindle (y Kindle Unlimited)</p>
+          <div class="stores">
+            <a class="store alt" href="https://www.amazon.es/dp/B0HWYLQ1Q5" target="_blank" rel="noopener noreferrer" aria-label="Leer «Mateo y el Secreto de los Siete Mares» en Kindle, Amazon España" data-amazon-event="amazon-click/mateo-kindle-es">España</a>
+            <a class="store alt" href="https://www.amazon.com.mx/dp/B0HWYLQ1Q5" target="_blank" rel="noopener noreferrer" aria-label="Leer «Mateo y el Secreto de los Siete Mares» en Kindle, Amazon México" data-amazon-event="amazon-click/mateo-kindle-mx">México</a>
+            <a class="store alt" href="https://www.amazon.com/dp/B0HWYLQ1Q5" target="_blank" rel="noopener noreferrer" aria-label="Leer «Mateo y el Secreto de los Siete Mares» en Kindle, Amazon internacional" data-amazon-event="amazon-click/mateo-kindle-int">Internacional</a>
+          </div>
+          <p class="book-more"><a href="/blog/libro-piratas-ninos-8-11-anos-mateo-siete-mares.html"><strong>Ver ficha y muestra interior →</strong></a></p>
+        </div>
+      </article>
     </section>
+
     <nav class="doors doors-home" aria-label="Secciones principales"><a href="/cuentos/">Cuentos para Imaginar</a><a href="/lecturas/">Lecturas para tu camino</a><a href="/blog/">Blog</a></nav>
     <p class="home-map"><a href="/descubre/">Descubre</a>, un mapa breve con artículos, láminas y libros.</p>
-    <section class="card" aria-labelledby="personalizado-home" style="max-width:34rem;margin:1.5rem auto;background:var(--green-soft);border:1.5px solid var(--green)">
-      <p class="badge">Regalo</p>
-      <h2 id="personalizado-home" style="font-family:var(--font-title);font-weight:normal;color:var(--green)">Cuentos personalizados: un regalo con su propia historia</h2>
-      <p>Un cuento en vídeo, con una canción con su nombre, donde tu peque, o dos hermanos, son los protagonistas. Tres modalidades, desde 34,90 € (IVA incluido).</p>
-      <p><a class="btn go" href="/cuento-personalizado/">Descubre las opciones</a></p>
-      <p><a href="/cuentos/#para-leer"><strong>Cuentos gratis para escuchar y descargar →</strong></a></p>
-    </section>
+
     <section class="card" aria-labelledby="gratis-home" style="max-width:46rem;margin:1.5rem auto;text-align:left">
       <p class="badge">Gratis</p>
       <h2 id="gratis-home" style="font-family:var(--font-title);font-weight:normal;color:var(--green);text-align:center">Para leer, escuchar y colorear, gratis</h2>
@@ -106,13 +157,22 @@
         <li><a href="/blog/preparar-peque-dentista-sin-miedo.html"><strong>Preparar a tu peque para el dentista sin miedo</strong></a>.</li>
         <li><a href="/blog/el-miedo-lo-que-traemos-al-nacer-1.html"><strong>El miedo: lo que traemos al nacer</strong></a>.</li>
       </ul>
-      <p style="text-align:center"><a class="btn go" href="/cuentos/">Todos los cuentos gratis</a></p>
+      <p style="text-align:center"><a class="btn go" href="/cuentos/#para-leer">Todos los cuentos gratis</a></p>
     </section>
-    <section class="card" aria-labelledby="blog-nueva" style="max-width:28rem;margin-left:auto;margin-right:auto">
-      <p class="badge">Nueva entrada del blog</p>
-      <h2 id="blog-nueva">Cómo preparar a tu peque para el dentista sin miedo</h2>
-      <p><a class="btn go" href="/blog/preparar-peque-dentista-sin-miedo.html">Leer la entrada</a></p>
+
+    <section class="card home-latest" aria-labelledby="blog-nueva">
+      <p style="text-align:center;margin-bottom:.35rem"><span class="badge">Últimas entradas del blog</span></p>
+      <h2 id="blog-nueva">Cómo dejar de dudar de tus decisiones</h2>
+      <p style="text-align:center">¿Cuánta energía has empleado en una situación que todavía no has vivido? Cuarta entrega de la serie <em>La confianza</em>.</p>
+      <p style="text-align:center"><a class="btn go" href="/blog/dejar-de-dudar-de-tus-decisiones.html">Leer la última entrada</a></p>
+      <ul class="home-latest-list">
+        <li><a href="/blog/libro-piratas-ninos-8-11-anos-mateo-siete-mares.html"><strong>Mateo y el Secreto de los Siete Mares:</strong> libro de aventuras de piratas para niños de 8 a 11 años</a></li>
+        <li><a href="/blog/falta-de-confianza-trabajo-dinero.html"><strong>Falta de confianza en uno mismo en el trabajo y el dinero</strong></a> (Serie · La confianza · III)</li>
+        <li><a href="/blog/falta-de-confianza-pareja-familia.html"><strong>Falta de confianza en la pareja y la familia</strong></a> (Serie · La confianza · II)</li>
+      </ul>
+      <p style="text-align:center;margin-bottom:0"><a href="/blog/"><strong>Ver todas las entradas del blog →</strong></a></p>
     </section>
+
     <section class="card newsletter-box" id="newsletter" aria-labelledby="newsletter-home">
       <p class="badge">Cartas</p>
       <h2 id="newsletter-home">Una carta a la semana</h2>
@@ -135,11 +195,11 @@
         <a href="/politica-de-privacidad/">Política de privacidad</a>
         <a href="/condiciones-de-venta/">Condiciones de venta</a>
         <a href="/sobre-mi/">Sobre mí</a>
+        <a href="/contacto/">Contacto</a>
         <a href="/newsletter/">Newsletter</a>
       </nav>
       <nav class="footer-social" aria-label="Redes de Alma Norel">
         <a href="https://www.instagram.com/alma_norel/" target="_blank" rel="noopener" aria-label="Instagram de Alma Norel, se abre en una pestaña nueva">Instagram</a>
-        <a href="https://www.youtube.com/@alma_norel" target="_blank" rel="noopener" aria-label="YouTube de Alma Norel, se abre en una pestaña nueva">YouTube</a>
         <a href="https://www.tiktok.com/@alma_norel" target="_blank" rel="noopener" aria-label="TikTok de Alma Norel, se abre en una pestaña nueva">TikTok</a>
         <a href="https://www.pinterest.com/alma_norel/" target="_blank" rel="noopener" aria-label="Pinterest de Alma Norel, se abre en una pestaña nueva">Pinterest</a>
         <a href="https://www.facebook.com/profile.php?id=61596446549677" target="_blank" rel="noopener" aria-label="Facebook de Alma Norel, se abre en una pestaña nueva">Facebook</a>
