@@ -6,6 +6,7 @@
    Si GoatCounter está bloqueado, el clic sigue y no hay excepción.
 
    Nombres:
+   - data-substack-event, por ejemplo substack-click/lecturas (también cuentos, laminas, menu)
    - data-amazon-event, por ejemplo amazon-click/ardi-es
    - lamina-descarga/<lámina>, en cualquier PDF de lámina o ficha
    - laminas-a-blog/<artículo> (o /indice), desde el rincón de /laminas-ardi/
@@ -214,6 +215,10 @@
   }
 
   function resolve(link) {
+    var substack = link.getAttribute("data-substack-event");
+    if (substack) {
+      return { path: substack, title: clean(link.textContent || substack) };
+    }
     var amazon = link.getAttribute("data-amazon-event");
     if (amazon) {
       var label = link.getAttribute("aria-label") || link.textContent || amazon;
