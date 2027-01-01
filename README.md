@@ -92,4 +92,4 @@ Notas:
 
 ## Privacidad
 
-GoatCounter cuenta las visitas sin cookies y sin rastrear a nadie entre webs. Google AdSense puede usar cookies para mostrar anuncios. Solo se recoge el correo de quien se suscribe voluntariamente a la newsletter (formulario de Brevo, con doble confirmación). El detalle está en `politica-de-privacidad/index.html`.
+GoatCounter cuenta las visitas sin cookies y sin rastrear a nadie entre webs. Google AdSense puede usar cookies para mostrar anuncios. La newsletter está en Substack (Substack Inc.): quien se suscribe lo hace directamente en Substack, conforme a su política de privacidad. Esta web no recoge el correo. El detalle está en `politica-de-privacidad/index.html`.
