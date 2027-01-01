@@ -208,6 +208,17 @@
   @media(max-width:360px){
     .site-header .doors{display:flex;flex-wrap:wrap}
   }
+
+  .cuento p:first-child::first-letter{all:unset}
+  @media(max-width:640px){
+    .site-header .doors{display:flex;flex-wrap:wrap;justify-content:center;padding:.6rem .75rem;gap:.35rem}
+    .site-header .doors a{font-size:.76rem;padding:.4rem .6rem;min-height:36px;line-height:1.2}
+  }
+
+  @media(min-width:361px) and (max-width:640px){
+    .site-header .doors{display:grid;grid-template-columns:1.32fr 1.18fr .92fr;padding:.6rem .75rem;gap:.35rem}
+    .site-header .doors a{font-size:.75rem;padding:.3rem .25rem;min-height:44px}
+  }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7646247166947572" crossorigin="anonymous"></script>
 </head>
