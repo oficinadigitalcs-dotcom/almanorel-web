@@ -23,7 +23,7 @@
   <!-- Fuente de la descripción del libro: https://www.penguinlibros.com/es/economia-politica-y-actualidad/324279-libro-padre-rico-padre-pobre-edicion-actualizada-9788466373005 -->
   <a class="skip" href="#contenido">Saltar al contenido</a>
   <header class="site-header reading-header">
-  <nav class="doors" aria-label="Secciones principales"><a href="/cuentos/">Cuentos para Imaginar</a><a href="/lecturas/">Lecturas para tu camino</a><a href="/newsletter/" data-substack-event="substack-click/menu">Newsletter</a></nav><div class="wrap">
+  <nav class="doors hub-menu" aria-label="Secciones principales"><div class="menu-group"><a class="menu-main" href="/cuentos/">Cuentos y libros</a><details class="menu-sub"><summary aria-label="Mostrar subsecciones de Cuentos y libros"></summary></details><div class="menu-panel"><a href="/cuentos/#cuentos-gratis">Cuentos gratis para leer y descargar</a><a href="/cuentos/#libros-amazon">Libros de Alma Norel en Amazon</a></div></div><div class="doors-secondary"><a href="/lecturas/">Lecturas para tu camino</a><a href="/newsletter/" data-substack-event="substack-click/menu">Newsletter</a></div></nav><div class="wrap">
     <p class="brand-kicker">Alma Norel</p>
     <h1>Padre rico, padre pobre</h1>
     <p class="subtitle">Aprender a mirar lo que construyes con lo que tienes</p>
@@ -137,5 +137,5 @@
   </div></footer>
 <script src="/assets/amazon-clicks.js"></script>
 <script data-goatcounter="https://almanorel.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-</body>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){document.querySelectorAll('.menu-sub[open]').forEach(function(d){d.removeAttribute('open');d.querySelector('summary').focus();});}});document.addEventListener('click',function(e){document.querySelectorAll('.menu-sub[open]').forEach(function(d){if(!d.parentElement.contains(e.target))d.removeAttribute('open');});});</script></body>
 </html>

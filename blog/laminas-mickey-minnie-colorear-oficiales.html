@@ -63,7 +63,7 @@
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
   <header class="site-header">
-  <nav class="doors" aria-label="Secciones principales"><a href="/cuentos/">Cuentos para Imaginar</a><a href="/lecturas/">Lecturas para tu camino</a><a href="/newsletter/" data-substack-event="substack-click/menu">Newsletter</a></nav>
+  <nav class="doors hub-menu" aria-label="Secciones principales"><div class="menu-group"><a class="menu-main" href="/cuentos/">Cuentos y libros</a><details class="menu-sub"><summary aria-label="Mostrar subsecciones de Cuentos y libros"></summary></details><div class="menu-panel"><a href="/cuentos/#cuentos-gratis">Cuentos gratis para leer y descargar</a><a href="/cuentos/#libros-amazon">Libros de Alma Norel en Amazon</a></div></div><div class="doors-secondary"><a href="/lecturas/">Lecturas para tu camino</a><a href="/newsletter/" data-substack-event="substack-click/menu">Newsletter</a></div></nav>
     <div class="wrap">
       <p class="brand-kicker">Alma Norel</p>
       <h1>Láminas de Mickey y Minnie para colorear gratis: dónde descargarlas oficiales</h1>
@@ -178,5 +178,5 @@
   </footer>
 <script src="/assets/amazon-clicks.js"></script>
 <script data-goatcounter="https://almanorel.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-</body>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){document.querySelectorAll('.menu-sub[open]').forEach(function(d){d.removeAttribute('open');d.querySelector('summary').focus();});}});document.addEventListener('click',function(e){document.querySelectorAll('.menu-sub[open]').forEach(function(d){if(!d.parentElement.contains(e.target))d.removeAttribute('open');});});</script></body>
 </html>
